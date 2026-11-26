@@ -1,4 +1,4 @@
 {
-  "stable": {"versionCode": 10, "versionName": "0.7.1", "apkUrl": "https://github.com/mehdin0555-lgtm/NinjaChat-releases/releases/download/v0.7.1/NinjaChat-0.7.1.apk", "sha256": "285304693f4f076b32da10cbfb24787f10399fbe3e4fa952d6f81556421acced", "notes": "دانلود به‌روزرسانی داخلی قابل ادامه است؛ اگر قطع شد، از همان‌جا ادامه پیدا می‌کند."},
-  "beta": {"versionCode": 10, "versionName": "0.7.1", "apkUrl": "https://github.com/mehdin0555-lgtm/NinjaChat-releases/releases/download/v0.7.1/NinjaChat-0.7.1.apk", "sha256": "285304693f4f076b32da10cbfb24787f10399fbe3e4fa952d6f81556421acced", "notes": "دانلود به‌روزرسانی داخلی قابل ادامه است؛ اگر قطع شد، از همان‌جا ادامه پیدا می‌کند."}
+  "stable": {"versionCode": 12, "versionName": "0.8.1", "apkUrl": "https://github.com/mehdin0555-lgtm/NinjaChat-releases/releases/download/v0.8.1/NinjaChat-0.8.1.apk", "sha256": "a6cf0ec439305ac244fc58f03fe38193ab0cb7797dac2dc3069d36bd634b0016", "notes": "رفع مشکل نمایش چت‌ها و مدیریت چند حساب تلگرام."},
+  "beta": {"versionCode": 12, "versionName": "0.8.1", "apkUrl": "https://github.com/mehdin0555-lgtm/NinjaChat-releases/releases/download/v0.8.1/NinjaChat-0.8.1.apk", "sha256": "a6cf0ec439305ac244fc58f03fe38193ab0cb7797dac2dc3069d36bd634b0016", "notes": "رفع مشکل نمایش چت‌ها و مدیریت چند حساب تلگرام."}
 }
