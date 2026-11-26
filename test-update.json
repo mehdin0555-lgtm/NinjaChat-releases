@@ -1,16 +1,16 @@
 {
   "stable": {
-    "versionCode": 17,
-    "versionName": "0.9.0",
-    "apkUrl": "https://github.com/mehdin0555-lgtm/NinjaChat-releases/releases/download/v0.9.0-test/NinjaChat-0.9.0-arm64-v8a.apk",
-    "sha256": "8e2c887365c90088b925b7e9a2eb037c48f7be5d6679e3e4a944c68174208df7",
-    "notes": "نسخه آزمایشی 0.9.0"
+    "versionCode": 18,
+    "versionName": "0.9.1",
+    "apkUrl": "https://github.com/mehdin0555-lgtm/NinjaChat-releases/releases/download/v0.9.1-test/NinjaChat-0.9.1-arm64-v8a.apk",
+    "sha256": "09f38705bf69732a37d344234d6dffdc7db2056bf55c5437a3f5abc8f9596b93",
+    "notes": "نسخه آزمایشی 0.9.1 با اصلاح نصب"
   },
   "beta": {
-    "versionCode": 17,
-    "versionName": "0.9.0",
-    "apkUrl": "https://github.com/mehdin0555-lgtm/NinjaChat-releases/releases/download/v0.9.0-test/NinjaChat-0.9.0-arm64-v8a.apk",
-    "sha256": "8e2c887365c90088b925b7e9a2eb037c48f7be5d6679e3e4a944c68174208df7",
-    "notes": "نسخه آزمایشی 0.9.0"
+    "versionCode": 18,
+    "versionName": "0.9.1",
+    "apkUrl": "https://github.com/mehdin0555-lgtm/NinjaChat-releases/releases/download/v0.9.1-test/NinjaChat-0.9.1-arm64-v8a.apk",
+    "sha256": "09f38705bf69732a37d344234d6dffdc7db2056bf55c5437a3f5abc8f9596b93",
+    "notes": "نسخه آزمایشی 0.9.1 با اصلاح نصب"
   }
 }
