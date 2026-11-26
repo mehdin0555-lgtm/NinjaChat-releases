@@ -1,1 +1,16 @@
-{"beta":{"apkUrl":"https://github.com/mehdin0555-lgtm/NinjaChat-releases/releases/download/v0.6.0/NinjaChat-0.6.0.apk","notes":"به‌روزرسانی داخلی برنامه، امضای ثابت Release و بهینه‌سازی سازگاری اندروید.","sha256":"03d56dddf42496bf9076963581f4a96a2750f02d8066e771d99776b9cf5eca66","versionCode":8,"versionName":"0.6.0"},"stable":{"apkUrl":"https://github.com/mehdin0555-lgtm/NinjaChat-releases/releases/download/v0.6.0/NinjaChat-0.6.0.apk","notes":"به‌روزرسانی داخلی برنامه، امضای ثابت Release و بهینه‌سازی سازگاری اندروید.","sha256":"03d56dddf42496bf9076963581f4a96a2750f02d8066e771d99776b9cf5eca66","versionCode":8,"versionName":"0.6.0"}}
+{
+  "stable": {
+    "versionCode": 9,
+    "versionName": "0.7.0",
+    "apkUrl": "https://github.com/mehdin0555-lgtm/NinjaChat-releases/releases/download/v0.7.0/NinjaChat-0.7.0.apk",
+    "sha256": "5975104acf0b71cb1a0268c924033a338684cb4393cff911cccc886d514c0a2f",
+    "notes": "مرحله هفتم: پاسخ، ویرایش، حذف و فوروارد پیام؛ ارسال عکس و فایل؛ نمایش عکس و رسانه‌ها؛ بارگذاری پیام‌های قدیمی‌تر."
+  },
+  "beta": {
+    "versionCode": 9,
+    "versionName": "0.7.0",
+    "apkUrl": "https://github.com/mehdin0555-lgtm/NinjaChat-releases/releases/download/v0.7.0/NinjaChat-0.7.0.apk",
+    "sha256": "5975104acf0b71cb1a0268c924033a338684cb4393cff911cccc886d514c0a2f",
+    "notes": "مرحله هفتم: پاسخ، ویرایش، حذف و فوروارد پیام؛ ارسال عکس و فایل؛ نمایش عکس و رسانه‌ها؛ بارگذاری پیام‌های قدیمی‌تر."
+  }
+}
