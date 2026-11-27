@@ -7,10 +7,10 @@
     "notes": "نسخه آزمایشی 0.9.6"
   },
   "beta": {
-    "versionCode": 23,
-    "versionName": "0.9.6",
-    "apkUrl": "https://github.com/mehdin0555-lgtm/NinjaChat-releases/releases/download/v0.9.6-test/NinjaChat-0.9.6-arm64-v8a.apk",
-    "sha256": "c4763047c6770d3725bdd1bfb489879362f7c8ac2ebedd15cbdea7ea11deede7",
+    "versionCode": 33,
+    "versionName": "0.9.16",
+    "apkUrl": "https://github.com/mehdin0555-lgtm/NinjaChat-releases/releases/download/v0.9.16-test/NinjaChat-0.9.16-arm64-v8a.apk",
+    "sha256": "fd9a153d3185640c55cf229ce6ce53bb61c2a11b095d1542741be8f3a32f9be0",
     "notes": "نسخه آزمایشی 0.9.6"
   }
 }
